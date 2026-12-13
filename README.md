@@ -9,7 +9,7 @@ Software Engineer (mainly Web backend) / Rustacean / Amateur Radio Operator (JL1
 
 ### General
 * [llm-natsuki-bot](https://github.com/kb10uy/llm-natsuki-bot) - LLM-based AI chatbot with various features
-* [MomiageMono](https://github.com/kb10uy/MomiageMono) - Monospaced font based on JetBrains Mono and 源暎モノゴ
+* [LongMomiageMono](https://github.com/kb10uy/LongMomiageMono) - Monospaced font based on JetBrains Mono and 源暎モノゴ
 * [monaxia](https://github.com/monaxia-ap/monaxia) - ActivityPub server implementation
 
 ### Amateur Radio
@@ -39,6 +39,7 @@ Software Engineer (mainly Web backend) / Rustacean / Amateur Radio Operator (JL1
 * [phorcys](https://github.com/kb10uy/phorcys) - OpenSoundControl protocol library for Rust
 
 ## Legacy / Abandoned Projects
+* [MomiageMono](https://github.com/kb10uy/MomiageMono) - Monospaced font based on JetBrains Mono and 源暎モノゴ
 * [speech-to-qso](https://github.com/kb10uy/speech-to-qso) - A push-to-talk voice input web app for logging QSOs
 * [random-regex-strgen](https://github.com/kb10uy/random-regex-strgen) - Generates random strings that matches specified regex
 * [exup](https://github.com/kb10uy/exup) - Unity package extraction
