@@ -9,7 +9,7 @@ Software Engineer (mainly Web backend) / Rustacean / Amateur Radio Operator (JL1
 
 ### General
 * [llm-natsuki-bot](https://github.com/kb10uy/llm-natsuki-bot) - LLM-based AI chatbot with various features
-* [LongMomiageMono](https://github.com/kb10uy/LongMomiageMono) - Monospaced font based on JetBrains Mono and 源暎モノゴ
+* [LongMomiageMono](https://github.com/kb10uy/LongMomiageMono) - Extended & Experimental Japanese Coding Font
 * [monaxia](https://github.com/monaxia-ap/monaxia) - ActivityPub server implementation
 
 ### Amateur Radio
